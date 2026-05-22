@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talabalar Ro'yxati UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="form-container">
+            <h2>Yangi talaba qo'shish</h2>
+            
+            <div class="input-group">
+                <input type="text" id="name-inp" placeholder="Ismingizni kiriting...">
+                <input type="text" id="surname-inp" placeholder="Familiyangizni kiriting...">
+            </div>
+
+            <button id="add-btn">
+                <i class="fas fa-user-plus"></i> TALABA QO'SHISH
+            </button>
+        </div>
+
+        <div class="results-container">
+            <div class="result-title">Talabalar ro'yxati:</div>
+            <div id="talabalar-list" class="talabalar-list">
+                <p class="empty-text">Hozircha ro'yxat bo'sh.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* Asosiy sozlamalar - Chiroyli shriftni ulaymiz */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Chiroyli va zamonaviy shrift */
+}
+
+body {
+    background-color: #f4f6f8; /* Yorug' va toza fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Forma uchun oyna dizayni */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); /* Yumshoq soya */
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input dizayni */
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+    background-color: #fdfdfd;
+}
+
+input:focus {
+    border-color: #ff9800; /* Tugma rangiga mos fokus */
+    box-shadow: 0 0 5px rgba(255, 152, 0, 0.2);
+}
+
+/* Rasmdagidek to'q sariq rangli, chiroyli tugma dizayni */
+button#add-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #ff9800; /* Rasmdagi to'q sariq rang */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700; /* Qalin matn */
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Ikonka va matn orasidagi joy */
+    box-shadow: 0 4px 10px rgba(255, 152, 0, 0.25);
+    letter-spacing: 1px; /* Matn orasidagi kenglik */
+}
+
+button#add-btn:hover {
+    background-color: #e68a00; /* Hover bo'lganda to'qroq rang */
+    box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
+}
+
+/* Natijalar ko'rsatiladigan qism */
+.results-container {
+    width: 100%;
+}
+
+.result-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Har bir talaba kartasi dizayni */
+.talaba-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+    border-left: 5px solid transparent;
+}
+
+.talaba-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left-color: #ff9800; /* Hoverda sariq chiziq */
+}
+
+.talaba-info {
+    font-size: 1.05rem;
+    color: #333;
+}
+
+.talaba-info strong {
+    font-weight: 600;
+}
+
+/* O'chirish tugmasi (Trash Icon) dizayni - Chiroyli */
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ccc; /* Odatiy holatda kulrang */
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.delete-btn:hover {
+    color: #e74c3c; /* Hoverda qizil */
+    background-color: #fceae9; /* Yumshoq qizil fon */
+}
+
+.empty-text {
+    color: #999;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
